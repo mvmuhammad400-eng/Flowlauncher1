@@ -1,0 +1,12 @@
+-source
+8
+-target
+8
+-bootclasspath
+/usr/lib/android-sdk/platforms/android-23/android.jar
+-classpath
+app/build/manual/gen
+-d
+app/build/manual/classes
+app/build/manual/gen/com/flowlauncher/R.java
+app/src/main/java/com/flowlauncher/MainActivity.java
